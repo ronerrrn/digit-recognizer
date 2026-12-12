@@ -10,4 +10,4 @@ data/dataset
 *.obj
 *.pdb
 *.ilk
-
+CMakeSettings.json
