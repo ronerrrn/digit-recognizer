@@ -25,17 +25,17 @@ else()
     target_compile_options(recognizer PRIVATE -Wall -Wextra -Wpedantic)
 endif()
 
-#
+
 # Собственные заголовки - проверяются со всеми предупреждениями
-#target_include_directories(recognizer PRIVATE
-#    "${CMAKE_CURRENT_SOURCE_DIR}/include"
-#)
+target_include_directories(recognizer PRIVATE
+  "${CMAKE_CURRENT_SOURCE_DIR}/include"
+)
 
 # Сторонние библиотеки (SYSTEM отключает для них предупреждения компилятора)
-#target_include_directories(recognizer SYSTEM PRIVATE
-#    "${CMAKE_CURRENT_SOURCE_DIR}/third_party"
-#)
-#
+target_include_directories(recognizer SYSTEM PRIVATE
+    "${CMAKE_CURRENT_SOURCE_DIR}/third_party"
+)
+
 
 
 # Автоматически копируем папку data/ рядом с скомпилированным .exe
