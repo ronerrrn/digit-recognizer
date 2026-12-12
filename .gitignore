@@ -1,1 +1,13 @@
+.vs/
+.vscode/
+
 build/
+out/
+data/mnist
+data/dataset
+
+*.exe
+*.obj
+*.pdb
+*.ilk
+
